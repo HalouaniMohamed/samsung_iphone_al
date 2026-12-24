@@ -1,4 +1,3 @@
-Project root: C:\Users\Sniki\Desktop\ENSIM\S9\Active Learning\Projet-al - Copy
 Device: cpu
 [1/15] running...
 [1/15] done
