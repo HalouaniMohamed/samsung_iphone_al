@@ -68,3 +68,7 @@ One test gives random numbers to the experiment and checks that the score is clo
 - There are very few recordings: 13, of about 10 seconds. The confidence intervals show the change between runs, not between phones.
 - There is no recording of an iPhone with a case on a table, so the new labels are not balanced.
 - The model decides on 20 ms alone. A vote over one second was not tested.
+
+## Credits
+
+Reworked in December 2026 with the help of Claude. The commits show it.
